@@ -1,0 +1,22 @@
+Diffusion Training Started on mps
+Epoch 0, Loss: 0.1161, Time: 126.65s
+Epoch 1, Loss: 0.0643, Time: 207.98s
+Epoch 2, Loss: 0.0575, Time: 289.41s
+Epoch 3, Loss: 0.0547, Time: 370.73s
+Epoch 4, Loss: 0.0526, Time: 452.48s
+Epoch 5, Loss: 0.0512, Time: 533.88s
+Epoch 6, Loss: 0.0505, Time: 615.70s
+Epoch 7, Loss: 0.0497, Time: 697.33s
+Epoch 8, Loss: 0.0490, Time: 779.13s
+Epoch 9, Loss: 0.0485, Time: 860.95s
+Epoch 10, Loss: 0.0481, Time: 942.87s
+Epoch 11, Loss: 0.0477, Time: 1024.91s
+Epoch 12, Loss: 0.0474, Time: 1106.52s
+Epoch 13, Loss: 0.0474, Time: 1188.85s
+Epoch 14, Loss: 0.0466, Time: 1270.81s
+Epoch 15, Loss: 0.0466, Time: 1353.09s
+Epoch 16, Loss: 0.0466, Time: 1434.99s
+Epoch 17, Loss: 0.0461, Time: 1516.95s
+Epoch 18, Loss: 0.0460, Time: 1599.08s
+Epoch 19, Loss: 0.0460, Time: 1681.96s
+Training Complete.
